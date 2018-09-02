@@ -1,6 +1,6 @@
 # Setup Streaming
 1. Create an audio codec profile for vorbis: [cast-vorbis](https://imgur.com/YXYZLBg)
-2. Create a video codec for VP8: [cast-libvps](https://imgur.com/6dxkj2S)
+2. Create a video codec for VP8: [cast-libvpx](https://imgur.com/6dxkj2S)
    * When using an Intel GPU it is possible to use VA-API hardware acceleration: [cast-vp8-vaapi](https://i.imgur.com/vOndNHV.png)
 3. Create a stream profile: [cast](https://imgur.com/FDpkoa4)
 
@@ -14,7 +14,7 @@
 
 # Setup TVHClient
 
-1. Make sure to use an IP-address instead of DNS-name for the connection
+1. Make sure to use an IP-address (e.g. 192.168.1.100) instead of DNS-name for the connection
 2. Set the following settings:
    * Under Casting set Cast playback profile to `cast`
    * Under Video and audio parameters set Media container to `WebM`
